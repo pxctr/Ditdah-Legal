@@ -6,7 +6,7 @@ Last updated: June 25, 2026
 
 1. Overview
 
-Ditdah CW ("the App") is developed and maintained by [YOUR NAME / COMPANY NAME] ("we", "us", or "our"). This Privacy Policy explains how we handle information in connection with your use of the App.
+Ditdah CW ("the App") is developed and maintained by Mustafa Sucu ("we", "us", or "our"). This Privacy Policy explains how we handle information in connection with your use of the App.
 
 We built Ditdah CW with privacy as a default. The App does not require an account, does not connect to the internet, and does not collect or transmit any personal data.
 
